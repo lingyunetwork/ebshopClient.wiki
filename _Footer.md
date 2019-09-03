@@ -1,1 +1,1 @@
-carl
+@copyright
